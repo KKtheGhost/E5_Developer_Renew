@@ -1,6 +1,7 @@
 #自动调用api保活，加密版
 name: Auto Api Task
 
+
 on:
   release:
     types: [published]
@@ -9,7 +10,7 @@ on:
       - master
       - develop
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '*/30 * * * *'
   watch:
     types: [started]
    
