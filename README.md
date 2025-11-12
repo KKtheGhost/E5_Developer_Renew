@@ -12,7 +12,7 @@ Documentation: [ENG](https://github.com/KKtheGhost/E5_Developer_Renew/blob/maste
 A Tiny Project to renew Microsoft 365 E5 Developer accounts with features:
 * Utilizes GitHub Actions to renew Microsoft 365 E5 Developer accounts.
 * 100% Free for use.
-* Security is ensured by using GitHub Secrets, no need to worry about the account being stolen.
+* Security is ensured by using GitHub Secrets, no need to worry about the account being stolen ggggggg.
 
 ## **Thanks to**
 * `@WangZiYingWen`：https://github.com/wangziyingwen/
